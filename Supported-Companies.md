@@ -4,6 +4,7 @@
 - Blizzard
 - Chase
 - Cisco
+- Cloudflare
 - Coinbase
 - CoStar Group
 - Discord
