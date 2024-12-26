@@ -18,6 +18,7 @@
 - Netflix
 - Palantir
 - Reddit
+- Robinhood
 - Salesforce
 - ServiceNow
 - Stripe
