@@ -30,7 +30,7 @@ Alphabetical List
 -	[Robinhood](https://robinhood.com/us/en/careers/)
 -	[Salesforce](https://www.salesforce.com/company/careers/)
 -	[ServiceNow](https://www.servicenow.com/careers.html)
--	[Square](https://careers.block.xyz/)
+-	[Square](https://careers.squareup.com/us/en)
 -	[Stripe](https://stripe.com/jobs)
 -	[The Browser Company](https://thebrowser.company/careers/)
 - [Weedmaps](https://www.weedmaps.com/careers)
