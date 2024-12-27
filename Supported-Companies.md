@@ -16,6 +16,7 @@
 - IBM
 - Meta
 - Netflix
+- Nike
 - Palantir
 - Reddit
 - Robinhood
