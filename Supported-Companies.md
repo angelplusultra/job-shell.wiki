@@ -33,5 +33,8 @@ Alphabetical List
 -	[Square](https://careers.squareup.com/us/en)
 -	[Stripe](https://stripe.com/jobs)
 -	[The Browser Company](https://thebrowser.company/careers/)
+- [Toast](https://careers.toasttab.com/)
+- [Uber](https://www.uber.com/us/en/careers/)
+
 - [Weedmaps](https://www.weedmaps.com/careers)
 
