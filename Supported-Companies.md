@@ -1,7 +1,7 @@
 
 # Supported Companies
 
-**Total: 30**
+**Total: 32**
 
 Use CMD+F (or CTRL+F) to quickly find a company.
 
@@ -17,6 +17,7 @@ Alphabetical List
 -	[CoStar Group](https://www.costargroup.com/careers)
 -	[Discord](https://discord.com/jobs)
 -	[Disney](https://jobs.disneycareers.com/)
+- [DoorDash](https://careersatdoordash.com)
 -	[Experian](https://www.experian.com/careers/)
 -	[Gen](https://www.gendigital.com/us/en/)
 -	[GitHub](https://github.com/about/careers)
@@ -26,6 +27,7 @@ Alphabetical List
 -	[Netflix](https://jobs.netflix.com/)
 -	[Nike](https://jobs.nike.com/)
 -	[Palantir](https://www.palantir.com/careers/)
+- [PayPal](https://careers.pypl.com/home/)
 -	[Reddit](https://www.redditinc.com/careers)
 -	[Robinhood](https://robinhood.com/us/en/careers/)
 -	[Salesforce](https://www.salesforce.com/company/careers/)
