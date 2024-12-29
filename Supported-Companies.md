@@ -1,7 +1,7 @@
 
 # Supported Companies
 
-**Total: 32**
+**Total: 33**
 
 Use CMD+F (or CTRL+F) to quickly find a company.
 
