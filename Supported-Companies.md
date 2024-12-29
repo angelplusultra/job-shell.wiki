@@ -9,6 +9,7 @@ Alphabetical List
 - [1Password](https://1password.com/jobs/)
 - [Airbnb](https://careers.airbnb.com/)
 -	[Anduril](https://www.anduril.com/careers/)
+- [Atlassian](https://www.atlassian.com/company/careers/all-jobs)
 -	[Blizzard](https://careers.blizzard.com/)
 -	[Chase](https://www.jpmorganchase.com/careers)
 -	[Cisco](https://jobs.cisco.com/)
