@@ -28,6 +28,7 @@ Alphabetical List
 -	[Netflix](https://jobs.netflix.com/)
 -	[Nike](https://jobs.nike.com/)
 -	[Palantir](https://www.palantir.com/careers/)
+- [Panasonic](https://careers.na.panasonic.com/careers-home)
 - [PayPal](https://careers.pypl.com/home/)
 -	[Reddit](https://www.redditinc.com/careers)
 -	[Robinhood](https://robinhood.com/us/en/careers/)
